@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.13",
+    "@astrojs/node": "^9.5.1",
     "@astrojs/react": "^4.4.2",
     "@tailwindcss/vite": "^4.1.18",
     "@types/canvas-confetti": "^1.9.0",
@@ -17,8 +18,10 @@
     "@types/react-dom": "^19.2.3",
     "astro": "^5.16.6",
     "canvas-confetti": "^1.9.4",
+    "motion": "^12.23.26",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
+    "resend": "^6.6.0",
     "tailwindcss": "^4.1.18"
   }
 }

@@ -1,13 +1,59 @@
-# Astro with Tailwind
+# Marcos Alanya - Portfolio
 
-```sh
-npm create astro@latest -- --template with-tailwindcss
+Personal portfolio built with Astro, React, and Tailwind CSS v4.
+
+## Tech Stack
+
+- **Framework:** Astro 5
+- **UI:** React 19
+- **Styling:** Tailwind CSS v4
+- **Animations:** Motion
+- **Runtime:** Node.js
+
+## Features
+
+- Responsive design (mobile-first)
+- Dark/Light theme toggle
+- Internationalization (EN/ES)
+- GitHub API integration for projects
+- Contact form
+- Smooth scroll animations
+
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/withastro/astro/tree/latest/examples/with-tailwindcss)
-[![Open with CodeSandbox](https://assets.codesandbox.io/github/button-edit-lime.svg)](https://codesandbox.io/p/sandbox/github/withastro/astro/tree/latest/examples/with-tailwindcss)
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/withastro/astro?devcontainer_path=.devcontainer/with-tailwindcss/devcontainer.json)
+## Project Structure
 
-Astro comes with [Tailwind](https://tailwindcss.com) support out of the box. This example showcases how to style your Astro project with Tailwind.
+```
+astro-app/
+├── src/
+│   ├── pages/
+│   │   ├── index.astro      # Main page
+│   │   └── api/
+│   │       └── contact.ts   # Contact form endpoint
+│   └── styles/
+│       └── global.css       # Global styles & CSS variables
+├── public/                   # Static assets
+├── astro.config.mjs         # Astro configuration
+└── package.json
+```
 
-For complete setup instructions, please see our [Tailwind Integration Guide](https://docs.astro.build/en/guides/integrations-guide/tailwind).
+## Environment Variables
+No environment variables required for basic functionality.
+
+## License
+
+MIT
