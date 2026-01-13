@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+.env.example
+.DS_Store
+.claude
+.astro
+dist
+.vscode
+.idea
+*.md
+README.md
